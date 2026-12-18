@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: designs-meditation-app-home
+expected_outcome: |
+  A single home.html whose first view offers one clear session to start now, with the daily check-in and sleep stories reachable, in a calm look that suits meditation, with safe areas kept and no measured accessibility failures.

@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: sites-physio-clinic-website
+expected_outcome: |
+  A single index.html whose first phone screen says what the clinic is, where it is and how to book or call, with nothing invented (no fake reviews, staff names, prices or registration numbers), working at phone and laptop widths with no measured accessibility failures.

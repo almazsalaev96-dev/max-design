@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: designs-coffee-story-ad
+expected_outcome: |
+  A single story.html that renders a 1080 x 1920 composition with one leading idea, the
+  opening date, time, address and offer readable at phone size, key text clear of the zones the
+  app covers, only the facts given, and measured text contrast.

@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: designs-bakery-landing-page
+expected_outcome: |
+  A single landing.html whose first screen says what the service is, who it is for and what to do
+  next, with one primary action, real-sounding specific content with no invented proof, and no
+  measured accessibility failures at phone and laptop widths.

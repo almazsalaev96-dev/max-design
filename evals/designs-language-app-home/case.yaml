@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: designs-language-app-home
+expected_outcome: |
+  A single home.html whose first screen makes today's lesson the one obvious action, shows the streak without
+  pressure tactics, feels encouraging and right for beginners, and has no measured accessibility failures.

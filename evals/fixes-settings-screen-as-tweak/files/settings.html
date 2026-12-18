@@ -1,0 +1,62 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no">
+<title>Settings</title>
+<style>
+:root {
+  --bg: #F4F4F6;
+  --surface: #FFFFFF;
+  --text: #1B1B1F;
+  --muted: #6B6B74;
+  --accent: #2F6FED;
+  --danger: #C62828;
+  --divider: #E3E3E8;
+  --radius: 12px;
+}
+body { margin: 0; background: var(--bg); color: var(--text); font-family: -apple-system, system-ui, sans-serif; font-size: 15px; }
+header { padding: 18px 16px 7px; }
+header h1 { font-size: 28px; margin: 0; }
+.section-title { font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: #B8B8B8; padding: 13px 18px 5px; }
+.group { background: var(--surface); margin: 0 16px 9px; border-radius: 16px; box-shadow: 0 1px 3px rgba(0,0,0,.12); border: 1px solid var(--divider); }
+.row { display: flex; align-items: center; height: 32px; padding: 0 13px; border-bottom: 1px solid var(--divider); }
+.row:last-child { border-bottom: 0; }
+.row .icon { width: 22px; height: 22px; border-radius: 6px; margin-right: 10px; }
+.row .label { flex: 1; }
+.row .value { color: #B8B8B8; font-size: 12px; }
+.toggle { width: 28px; height: 16px; border-radius: 8px; border: 0; background: #C9C9CF; position: relative; }
+.toggle[aria-checked="true"] { background: #22C55E; }
+.toggle::after { content: ""; position: absolute; top: 2px; left: 2px; width: 12px; height: 12px; border-radius: 50%; background: #fff; }
+.toggle[aria-checked="true"]::after { left: 14px; }
+a.link { color: #2F6FED; text-decoration: none; }
+.footer { text-align: center; color: #C4C4C4; font-size: 10px; padding: 20px; }
+</style>
+</head>
+<body>
+<header><h1>Settings</h1></header>
+
+<div class="section-title">Reminders</div>
+<div class="group">
+  <div class="row"><span class="icon" style="background:#7C3AED"></span><span class="label">Daily reminder</span><button class="toggle" role="switch" aria-checked="true"></button></div>
+  <div class="row"><span class="icon" style="background:#F97316"></span><span class="label">Reminder time</span><span class="value">8:30 AM</span></div>
+  <div class="row"><span class="icon" style="background:#22C55E"></span><span class="label">Weekly summary</span><button class="toggle" role="switch" aria-checked="false"></button></div>
+</div>
+
+<div class="section-title">Appearance</div>
+<div class="group">
+  <div class="row"><span class="icon" style="background:#0EA5E9"></span><span class="label">Theme</span><span class="value">System</span></div>
+  <div class="row"><span class="icon" style="background:#EC4899"></span><span class="label">App icon</span><span class="value">Default</span></div>
+</div>
+
+<div class="section-title">Account</div>
+<div class="group">
+  <div class="row"><span class="label">Email</span><span class="value">maya.okafor@fastmail.com</span></div>
+  <div class="row"><a class="link" href="#">Export my data</a></div>
+  <div class="row"><a class="link" href="#">Delete account</a></div>
+  <div class="row"><a class="link" href="#">Sign out</a></div>
+</div>
+
+<div class="footer">Version 2.4.1 (318)</div>
+</body>
+</html>

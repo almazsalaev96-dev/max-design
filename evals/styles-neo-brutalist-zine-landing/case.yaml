@@ -1,0 +1,5 @@
+schema_version: "1.1"
+name: styles-neo-brutalist-zine-landing
+expected_outcome: |
+  A single index.html that is unmistakably neo-brutalist (thick outlines, hard offset shadows, flat loud color,
+  heavy type) while staying readable and usable on a phone and a laptop, with only facts the user gave.

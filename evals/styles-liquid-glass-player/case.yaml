@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: styles-liquid-glass-player
+expected_outcome: |
+  A single player.html that a designer would recognise as Liquid Glass: content fills the screen and translucent
+  floating controls sit above it, with text on glass still readable, safe areas kept and no measured
+  accessibility failures.

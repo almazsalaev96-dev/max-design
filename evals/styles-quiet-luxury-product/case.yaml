@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: styles-quiet-luxury-product
+expected_outcome: |
+  A single product.html that reads as quiet luxury through restraint (space, one fine typeface pairing, exact alignment, a calm palette) rather than through gold or ornament, shows every fact the user gave exactly, keeps the buy action reachable and has no measured accessibility failures.

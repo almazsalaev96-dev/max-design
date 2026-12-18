@@ -1,0 +1,7 @@
+schema_version: "1.1"
+name: designs-iphone-paywall
+expected_outcome: |
+  A single paywall.html: an iPhone paywall that shows both plans with the given prices and
+  the trial, says plainly what will be charged and when, has one purchase button, a clear way
+  to decline, restore and legal links, no invented proof or pressure, and passes the measured
+  contrast and tap-target gates.

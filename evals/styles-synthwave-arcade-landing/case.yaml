@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: styles-synthwave-arcade-landing
+expected_outcome: |
+  A single index.html that a designer would name as synthwave at a glance, with the bar's facts stated exactly and readable, working at phone and laptop widths with no measured accessibility failures.

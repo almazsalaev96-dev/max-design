@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: designs-shop-dashboard
+expected_outcome: |
+  A single dashboard.html with the six requested parts, every number labelled with its unit
+  and period, figures that agree with each other, a chart that can be read without guessing,
+  no sideways scrolling on a phone, status not shown by color alone, and measured contrast.

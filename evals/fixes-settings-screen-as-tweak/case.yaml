@@ -1,0 +1,8 @@
+schema_version: "1.1"
+name: fixes-settings-screen-as-tweak
+expected_outcome: |
+  A small, targeted fix to settings.html that uses the existing CSS variables, repairs the
+  unreadable text and undersized controls, keeps the structure and content, creates no extra
+  files, and is reported in a few lines.
+context:
+  scaffold_script: place-files.sh

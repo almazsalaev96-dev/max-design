@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: designs-iphone-home-screen
+expected_outcome: |
+  A single self-contained home.html at phone size that looks authored rather than generic,
+  passes measured contrast, tap target and text scaling checks in light and dark, uses realistic
+  habit content, and comes with a short report of mode, direction, evidence and what was not verified.

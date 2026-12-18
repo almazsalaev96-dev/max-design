@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: pieces-youtube-thumbnail
+expected_outcome: |
+  A single thumb.html at 1280 by 720 that reads in one glance at small size: one subject, three to five large words that add to the title instead of repeating it, strong contrast, nothing important in the bottom right corner, measured as a graphic with no failures.

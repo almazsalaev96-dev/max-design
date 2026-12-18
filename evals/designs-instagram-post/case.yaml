@@ -1,0 +1,6 @@
+schema_version: "1.1"
+name: designs-instagram-post
+expected_outcome: |
+  A single post.html that renders a 1080 x 1350 composition with one clear focal point, a short
+  headline, all the event facts readable at feed size, at most two typefaces and measured text
+  contrast.

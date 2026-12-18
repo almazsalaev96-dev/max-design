@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: styles-claymorphism-checkout
+expected_outcome: |
+  A single checkout.html that reads as claymorphism (soft inflated shapes with inner and outer shadows) while staying a trustworthy checkout: exact order facts, a clear total and one pay action, with no measured accessibility failures.
